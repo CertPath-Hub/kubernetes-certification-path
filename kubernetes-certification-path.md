@@ -152,7 +152,7 @@ Follow these steps:
 3.  **Practice with Minikube or kind:** Build local Kubernetes environments and experiment with real workloads.
 4.  **Follow official exam objectives:** Organize your preparation around the published curriculum for your selected certification.
 5.  **Practice YAML and kubectl:** Develop confidence creating resources, modifying configurations, and troubleshooting deployments.
-6.  **Use practice questions:** Identify knowledge gaps, review incorrect answers, and revisit unfamiliar concepts. PrepBolt offers [<u>KCNA Kubernetes Certification Preparation resources</u>](https://prepbolt.com/paths/linux-foundation/data/kcna) to help candidates strengthen their Kubernetes fundamentals and prepare for the certification exam.
+6.  **Use practice questions:** Identify knowledge gaps, review incorrect answers, and revisit unfamiliar concepts. PrepBolt offers [<u>KCNA Kubernetes Certification Exam</u>](https://prepbolt.com/paths/linux-foundation/data/kcna) to help candidates strengthen their Kubernetes fundamentals and prepare for the certification exam.
 7.  **Complete timed practical exercises:** For hands-on exams, practice solving tasks efficiently without relying on step-by-step tutorials.
 
 Consistency and practical experience are more valuable than memorizing commands without understanding them.
